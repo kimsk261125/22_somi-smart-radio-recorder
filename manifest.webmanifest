@@ -1,0 +1,1 @@
+{"name": "22. 소미의 스마트 라디오 녹음실", "short_name": "소미 라디오", "start_url": "./index.html", "display": "standalone", "background_color": "#fff8fd", "theme_color": "#9d55ca", "icons": [{"src": "icon.png", "sizes": "192x192 512x512", "type": "image/png", "purpose": "any maskable"}]}
